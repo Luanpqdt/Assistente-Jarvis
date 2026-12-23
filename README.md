@@ -2,13 +2,22 @@
 
 Assistente de voz em Python que escuta comandos em português pelo microfone e responde falando.
 
+A versão atual evoluiu o projeto original com ideias inspiradas no [OpenUltron](https://github.com/codeWithNitish01/OpenUltron) — palavra de ativação, comandos instantâneos sem IA e confirmação antes de encerrar — mantendo o código próprio, simples e em português.
+
+## Como funciona
+
+Diga **"Jarvis"** seguido do comando, por exemplo: *"Jarvis, que horas são?"*.
+Conversas sem a palavra de ativação são ignoradas.
+
 ## O que ele faz
 
 - Cumprimenta de acordo com o horário (bom dia, boa tarde ou boa noite)
-- Diz as horas quando você pergunta "que horas são"
+- Diz as horas e a data de hoje
 - Pesquisa na Wikipédia em português e lê um resumo do resultado
-- Abre o YouTube e o Google por comando de voz
-- Encerra ao ouvir "desligar" ou "fechar sistema"
+- Pesquisa qualquer termo no Google
+- Abre YouTube, Google, Gmail, GitHub e WhatsApp Web por comando de voz
+- Lista os próprios comandos ao ouvir "ajuda"
+- Pede confirmação por voz antes de desligar
 
 ## Tecnologias
 
